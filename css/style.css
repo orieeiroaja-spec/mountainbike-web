@@ -1,0 +1,196 @@
+:root {
+    --font-heading: 'Montserrat', sans-serif;
+    --font-body: 'Poppins', sans-serif;
+    --bg-light: #F9F9F9;
+    --bg-dark: #0E1117;
+    --text-dark: #212529;
+    --text-light: #F9F9F9;
+    --primary: #007BFF;
+    --nav-bg: #1B2735;
+    --card-bg-dark: #1C1F26;
+    --transition: 0.4s ease;
+}
+
+body {
+    font-family: var(--font-body);
+    font-weight: 400;
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+    transition: var(--transition);
+}
+
+/* Navbar */
+.navbar {
+    background: transparent;
+    transition: var(--transition);
+}
+.navbar.scrolled {
+    background: var(--nav-bg);
+}
+.navbar-dark .nav-link {
+    color: #fff !important;
+    transition: var(--transition);
+}
+.navbar-dark .nav-link:hover {
+    color: var(--primary) !important;
+}
+h1, h2, h3, h4, h5, h6, .navbar-brand, .btn {
+    font-family: var(--font-heading);
+    letter-spacing: 0.5px;
+}
+
+/* Button refinement */
+.btn {
+  font-family: var(--font-heading);
+  font-weight: 540;
+  letter-spacing: 0.3px;
+  border-radius: 30px;
+}
+
+/* Navbar refinement */
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+.nav-link {
+  font-family: var(--font-heading);
+  font-weight: 500;
+}
+
+
+/* Hero */
+.hero {
+  background: url('../img/hero-bg.jpg') center/cover no-repeat;
+  min-height: 100vh;
+  position: relative;
+}
+.hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+.hero .container {
+  position: relative;
+  z-index: 2;
+}
+.hero h1 {
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.hero p {
+  font-family: var(--font-body);
+  font-weight: 400;
+}
+
+/* Cards */
+.package-card img {
+  transition: transform 0.4s ease;
+  height: 220px;
+  object-fit: cover;
+}
+.package-card:hover img {
+  transform: scale(1.10);
+}
+
+/* News Cards */
+.news-card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+/* Footer */
+.footer {
+  background: var(--nav-bg);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  transition: var(--transition);
+}
+
+.footer h5, .footer h4 {
+  color: #fff;
+}
+
+.footer p {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.9rem;
+}
+
+.footer-links a {
+  display: block;
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  margin-bottom: 6px;
+  transition: color 0.3s ease;
+}
+.footer-links a:hover {
+  color: var(--primary);
+}
+
+.footer .newsletter-form input {
+  border-radius: 20px;
+  padding-left: 15px;
+  border: none;
+}
+.footer .newsletter-form button {
+  border-radius: 20px;
+  padding: 0 15px;
+}
+
+.footer .social-links a {
+  color: #fff;
+  margin: 0 10px;
+  font-size: 1.3rem;
+  transition: color 0.3s;
+}
+.footer .social-links a:hover {
+  color: var(--primary);
+}
+
+.footer-bottom {
+  background: rgba(0, 0, 0, 0.25);
+}
+
+/* Dark Mode Footer */
+body.dark .footer {
+  background: #000;
+}
+body.dark .footer-links a {
+  color: rgba(255, 255, 255, 0.7);
+}
+body.dark .footer-links a:hover {
+  color: var(--primary);
+}
+body.dark .footer-bottom {
+  background: #0A0A0A;
+}
+
+
+/* DARK MODE */
+body.dark {
+  background: var(--bg-dark);
+  color: var(--text-light);
+}
+body.dark .navbar {
+  background: rgba(27, 39, 53, 0.8);
+}
+body.dark .card {
+  background: var(--card-bg-dark);
+  color: var(--text-light);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+body.dark .btn-primary {
+  background: var(--primary);
+  color: #fff;
+}
+body.dark .footer {
+  background: #000;
+}
+body.dark .footer-links a {
+  color: rgba(255, 255, 255, 0.7);
+}
+body.dark .footer-links a:hover {
+  color: var(--primary);
+}
+body.dark .footer-bottom {
+  background: #0A0A0A;
+}

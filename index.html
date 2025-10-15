@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mountain Bike | Explore Your Ride</title>
+
+  <!-- Bootstrap & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- AOS Animation & Font -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav id="navbar" class="navbar navbar-expand-lg fixed-top navbar-dark">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">MOUNTAIN<span class="text-primary">bike</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navmenu">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item"><a href="#" class="nav-link active">Home</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Paket</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Tentang Kami</a></li>
+          <li class="nav-item me-3"><a href="#" class="btn btn-primary px-3">Get Contact</a></li>
+          <li class="nav-item">
+            <button id="themeToggle" class="btn btn-outline-light rounded-circle p-2">
+              <i id="themeIcon" class="bi bi-moon"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero d-flex align-items-center text-center text-white">
+    <div class="container" data-aos="fade-up">
+      <h1 class="display-3 fw-bold mb-3">EXPLORE THE MOUNTAIN</h1>
+      <p class="lead mb-4">Adventure awaits — ride, explore, and discover the thrill of mountain biking tours.</p>
+      <a href="#packages" class="btn btn-outline-light btn-lg">Explore Packages</a>
+    </div>
+  </section>
+
+  <!-- Packages -->
+  <section id="packages" class="py-5">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-4" data-aos="fade-up">Explore Our Tour Packages</h2>
+      <div class="row g-4">
+        <div class="col-md-4" data-aos="zoom-in">
+          <div class="card h-100 shadow-sm package-card">
+            <img src="img/trail.webp" class="card-img-top" alt="Trail">
+            <div class="card-body">
+              <h5 class="card-title fw-semibold">Trail Adventure</h5>
+              <p class="card-text">Challenge steep climbs and enjoy stunning forest views with our guided trail tours.</p>
+              <a href="#" class="btn btn-primary w-100">View Details</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+          <div class="card h-100 shadow-sm package-card">
+            <img src="img/enduro.jpg" class="card-img-top" alt="Enduro">
+            <div class="card-body">
+              <h5 class="card-title fw-semibold">Enduro Ride</h5>
+              <p class="card-text">A perfect balance between uphill endurance and downhill speed for thrill-seekers.</p>
+              <a href="#" class="btn btn-primary w-100">View Details</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+          <div class="card h-100 shadow-sm package-card">
+            <img src="img/downhill.webp" class="card-img-top" alt="Downhill">
+            <div class="card-body">
+              <h5 class="card-title fw-semibold">Downhill Madness</h5>
+              <p class="card-text">Experience pure adrenaline on our steep and fast downhill mountain routes.</p>
+              <a href="#" class="btn btn-primary w-100">View Details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section class="news py-5">
+    <div class="container">
+      <h2 class="fw-bold text-center mb-4" data-aos="fade-up">News & Events</h2>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4" data-aos="fade-up">
+          <div class="card news-card h-100 shadow-sm">
+            <img src="img/event1.jpg" class="card-img-top" alt="Event 1">
+            <div class="card-body">
+              <h5 class="card-title">Mountain Fest 2025</h5>
+              <p class="card-text">Join hundreds of riders in our biggest annual mountain biking event!</p>
+              <a href="#" class="text-primary fw-semibold">Read More →</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="card news-card h-100 shadow-sm">
+            <img src="img/event2.jpg" class="card-img-top" alt="Event 2">
+            <div class="card-body">
+              <h5 class="card-title">Tips: Bike Care 101</h5>
+              <p class="card-text">Keep your bike in top shape before every ride with these essential maintenance tips.</p>
+              <a href="#" class="text-primary fw-semibold">Read More →</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="card news-card h-100 shadow-sm">
+            <img src="img/event3.jpg" class="card-img-top" alt="Event 3">
+            <div class="card-body">
+              <h5 class="card-title">New Trail Opens in Sentul</h5>
+              <p class="card-text">Discover the latest scenic routes designed for both beginners and pros.</p>
+              <a href="#" class="text-primary fw-semibold">Read More →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer text-white pt-5">
+    <div class="container pb-4">
+      <div class="row gy-4">
+
+        <!-- Brand -->
+        <div class="col-md-3">
+          <h4 class="fw-bold mb-3">MOUNTAIN<span class="text-primary">bike</span></h4>
+          <p>Experience the thrill of adventure with our curated mountain bike tours. Ride, explore, and conquer new heights.</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-md-3">
+          <h5 class="fw-semibold mb-3">Quick Links</h5>
+          <ul class="list-unstyled footer-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Paket Tour</a></li>
+            <li><a href="#">Tentang Kami</a></li>
+            <li><a href="#">Pemesanan</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+        </div>
+
+        <!-- Customer Service -->
+        <div class="col-md-3">
+          <h5 class="fw-semibold mb-3">Customer Service</h5>
+          <ul class="list-unstyled footer-links">
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Syarat & Ketentuan</a></li>
+            <li><a href="#">Kebijakan Privasi</a></li>
+            <li><a href="#">Hubungi Kami</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="col-md-3">
+          <h5 class="fw-semibold mb-3">Stay Updated</h5>
+          <p class="small">Dapatkan update event & promo terbaru dari kami langsung ke email kamu!</p>
+          <form class="newsletter-form d-flex">
+            <input type="email" class="form-control me-2" placeholder="Your Email">
+            <button class="btn btn-primary"><i class="bi bi-send"></i></button>
+          </form>
+          <div class="social-links mt-3">
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-youtube"></i></a>
+            <a href="#"><i class="bi bi-twitter-x"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom py-3 mt-4">
+      <div class="container text-center small text-secondary">
+        &copy; 2025 <strong>MountainBike</strong>. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
